@@ -1,0 +1,1 @@
+You can learn about various national festivals and won't miss any of them. Before your trip, check if there are any holidays so that you can make a better plan. We also offer customizable recording functions that can quickly record your important schedules, whether they are related to work or family, to ensure that you won't miss anything.
